@@ -1,0 +1,27 @@
+{
+  "name": "クラスタスウケツ｜理由つきの話し合いと投票",
+  "short_name": "クラスタスウケツ",
+  "description": "問いを決めて案を出し合い、それぞれの案に「よいところ（理由）」「心配なところ」を集めて画面に並べます。理由を見たうえで投票へ。投票のしかた：1人1票／いくつでも選べる（○をつけた数）／順位をつける（ボルダ得点と、最下位を落としていく決選方式",
+  "id": "/class-tasuuketsu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
